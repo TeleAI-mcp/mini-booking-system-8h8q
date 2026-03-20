@@ -1,2 +1,3 @@
-# mini-booking-system-8h8q
-Mini Booking System with automated issue commenting
+# Mini Booking System 8H8Q
+
+Automated issue comment bot repository.
